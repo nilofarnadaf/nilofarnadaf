@@ -13,11 +13,11 @@ Data Analyst based in Pune, India, with a Post Graduate Diploma in Big Data Anal
 ---
 
 #### Featured Projects
-1. **[Online Retail Sales & Customer Segmentation](https://github.com)** *(Python, SQL, Power BI)*  
+1. **[Online Retail Sales & Customer Segmentation](https://github.com/nilofarnadaf/online-retail-ecommerce-sales-analysis)** *(Python, SQL, Power BI)*  
    Cleaned and analyzed 392K+ transaction records and built an interactive Power BI dashboard. Through RFM segmentation, found that the top 10% of customers generated ~60% of total revenue.
-2. **[Instacart Market Basket & Reorder Analysis](https://github.com)** *(Python, SQL)*  
+2. **[Instacart Market Basket & Reorder Analysis](https://github.com/nilofarnadaf/instacart-analysis)** *(Python, SQL)*  
    Analyzed 32M+ order-product records using MySQL (CTEs, Window Functions) and Python to identify high-frequency product bundles, peak order times, and reorder rates.
-3. **[Superstore Sales SQL Analysis](https://github.com)** *(MySQL)*  
+3. **[Superstore Sales SQL Analysis](https://github.com/nilofarnadaf/Superstore_SQL_Analysis)** *(MySQL)*  
    Analyzed regional, category, and customer segment sales data using SQL queries to identify seasonal trends and profit margins.
 
 ---
